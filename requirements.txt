@@ -1,0 +1,6 @@
+streamlit>=1.40,<2
+groq
+gTTS
+requests
+PyMuPDF
+python-dotenv
